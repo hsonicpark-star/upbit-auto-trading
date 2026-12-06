@@ -1,5 +1,12 @@
 [
   {
+    "ts": "2026-12-07 01:00:08 KST",
+    "type": "RUN",
+    "signal": "SELL",
+    "price": 63640000.0,
+    "dry_run": false
+  },
+  {
     "ts": "2026-12-06 21:00:04 KST",
     "type": "RUN",
     "signal": "SELL",
@@ -3511,12 +3518,5 @@
       "reason": "BTC 잔고 없음"
     },
     "price": 105665000.0
-  },
-  {
-    "ts": "2026-09-15 05:00:05 KST",
-    "type": "RUN",
-    "signal": "HOLD",
-    "price": 106612000.0,
-    "dry_run": false
   }
 ]
