@@ -1,5 +1,12 @@
 [
   {
+    "ts": "2026-12-07 05:00:04 KST",
+    "type": "RUN",
+    "signal": "SELL",
+    "price": 63986000.0,
+    "dry_run": false
+  },
+  {
     "ts": "2026-12-07 01:00:08 KST",
     "type": "RUN",
     "signal": "SELL",
@@ -3506,17 +3513,5 @@
     "signal": "SELL",
     "price": 105665000.0,
     "dry_run": false
-  },
-  {
-    "ts": "2026-09-15 09:00:07 KST",
-    "type": "ORDER",
-    "ticker": "KRW-BTC",
-    "signal": "SELL",
-    "prev_signal": "HOLD",
-    "order": {
-      "status": "SKIP",
-      "reason": "BTC 잔고 없음"
-    },
-    "price": 105665000.0
   }
 ]
