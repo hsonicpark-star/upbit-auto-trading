@@ -1,11 +1,11 @@
 {
   "ticker": "KRW-BTC",
   "signal": "SELL",
-  "reason": "가격(63,752,000) < Donchian하단(58,689,000) 또는 SMA29(68,250,483) 하회",
-  "current_price": 63752000.0,
+  "reason": "가격(64,568,000) < Donchian하단(58,689,000) 또는 SMA29(68,250,483) 하회",
+  "current_price": 64568000.0,
   "donchian_upper": 68640000.0,
   "donchian_lower": 58689000.0,
   "sma": 68250482.7586207,
-  "updated_at": "2026-12-24 13:00:04 KST",
+  "updated_at": "2026-12-24 17:00:05 KST",
   "profit_pct": null
 }
