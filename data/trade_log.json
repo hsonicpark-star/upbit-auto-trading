@@ -1,5 +1,12 @@
 [
   {
+    "ts": "2026-12-25 21:00:05 KST",
+    "type": "RUN",
+    "signal": "HOLD",
+    "price": 67870000.0,
+    "dry_run": false
+  },
+  {
     "ts": "2026-12-25 17:00:04 KST",
     "type": "RUN",
     "signal": "SELL",
@@ -3505,13 +3512,6 @@
     "type": "RUN",
     "signal": "HOLD",
     "price": 115327000.0,
-    "dry_run": false
-  },
-  {
-    "ts": "2026-10-03 21:00:05 KST",
-    "type": "RUN",
-    "signal": "HOLD",
-    "price": 115253000.0,
     "dry_run": false
   }
 ]
