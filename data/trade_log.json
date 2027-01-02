@@ -1,5 +1,12 @@
 [
   {
+    "ts": "2027-01-03 05:00:04 KST",
+    "type": "RUN",
+    "signal": "HOLD",
+    "price": 63984000.0,
+    "dry_run": false
+  },
+  {
     "ts": "2027-01-03 01:00:04 KST",
     "type": "RUN",
     "signal": "SELL",
@@ -3530,13 +3537,6 @@
     "type": "RUN",
     "signal": "SELL",
     "price": 112168000.0,
-    "dry_run": false
-  },
-  {
-    "ts": "2026-10-13 01:00:07 KST",
-    "type": "RUN",
-    "signal": "SELL",
-    "price": 111723000.0,
     "dry_run": false
   }
 ]
